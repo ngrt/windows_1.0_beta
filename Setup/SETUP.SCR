@@ -1,0 +1,851 @@
+
+    Setup prepares Microsoft Windows to run on your computer.
+    It also helps you set up your disks in the most efficient way for:
+
+        - starting Microsoft Windows
+        - running Windows applications
+        - printing from Windows
+
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                    C        :
+                  : Quit                        Q        :
+                  +--------------------------------------+
+.
+
+    You can set up Microsoft Windows to run from a floppy disk or
+    from a hard disk.  Please indicate the type of disk you want.
+
+
+    When you're   +-------------------------------------+
+    ready:        : TO                         PRESS    :
+                  +-------------------------------------+
+                  : Setup on a floppy disk       F      :
+                  : Setup on a hard disk         H      :
+                  : Quit                         Q      :
+                  +-------------------------------------+
+.
+
+                               Setup Menu
+    +-----------------------------------------------------------------+
+    : TO                                                    PRESS     :
+    +-----------------------------------------------------------------+
+    : Format data disks                                       F       :
+    :    Prepares or "formats" blank disks so you store               :
+    :    programs or data on them.                                    :
+    :                                                                 :
+    : Backup master disks                                     B       :
+    :    Allows you to make copies of your Windows master             :
+    :    disks.                                                       :
+    :                                                                 :
+    : Set up  Windows system                                  S       :
+    :    Allows you to configure Windows to your system.              :
+    :                                                                 :
+    : Set up printer/plotter information                      P       :
+    :    Tells Microsoft Windows what kind of printer or              :
+    :    plotter you have.                                            :
+    :                                                                 :
+    : Quit                                                    Q       :
+    +-----------------------------------------------------------------+
+    If this is the first time you have used Setup, do these in order.
+.
+
+    This procedure prepares or "formats" blank disks so you can store
+    programs or data on them.  Use this procedure to prepare disks
+    before you backup your master disks and to prepare a disk for
+    creating your Microsoft Windows system disk.
+
+             ________________                  ________________
+            :       __       :                :       __       :
+            : =====[__]===== :                : =====[__]===== :
+            :________________:                :________________:
+
+             Put the DOS disk                  Put a blank disk
+              into drive A.                      into drive B.
+
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  : Return to Setup Menu          M      :
+                  +--------------------------------------+
+.
+
+    The disks are not arranged correctly for this procedure.
+    Please put the MS-DOS disk in drive A and a blank disk
+    in drive B.
+
+             ________________                  ________________
+            :       __       :                :       __       :
+            : =====[__]===== :                : =====[__]===== :
+            :________________:                :________________:
+
+             Put the DOS disk                  Put a blank disk
+               into drive A.                     into drive B.
+
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  : Return to Setup Menu          M      :
+                  +--------------------------------------+
+.
+
+    You can now store programs or data on the disk you have
+    just formatted.
+
+    If you would like to format another disk now, replace the disk
+    in drive B with another unformatted disk.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Format another disk           F      :
+                  : Return to Setup Menu          M      :
+                  +--------------------------------------+
+.
+
+    This procedure copies or "backups" your master disks so that
+    you may store them away for safekeeping.
+
+             ________________                  ________________
+            :       __       :                :       __       :
+            : =====[__]===== :                : =====[__]===== :
+            :________________:                :________________:
+
+           Put the master disk               Put a formatted disk
+              into drive A.                      into drive B.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  : Return to Setup Menu          M      :
+                  +--------------------------------------+
+.
+
+    This disk in drive B is formatted, but already has files on it.
+    Please place a blank, formatted disk in drive B.
+
+             ________________                  ________________
+            :       __       :                :       __       :
+            : =====[__]===== :                : =====[__]===== :
+            :________________:                :________________:
+
+           Put the master disk               Put a formatted disk
+              into drive A.                     into drive B.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  : Return to Setup Menu          M      :
+                  +--------------------------------------+
+
+.
+
+    The disk has been copied.  You should store your master disk in
+    a safe place.
+
+    If you would like to backup another disk now, replace the disk in
+    drive A with another master disk and the disk in drive B with
+    another formatted disk.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Backup another disk           B      :
+                  : Return to Setup Menu          M      :
+                  +--------------------------------------+
+.
+
+    Setup is reading the necessary files from the Utilities disk.
+.
+
+    Setup is reading the necessary files from the Setup disk.
+.
+
+    Setup will help you set up Microsoft Windows on your hard
+    disk by:
+
+        - copying the Microsoft Windows Desktop programs
+        - telling Microsoft Windows what kind of graphics card
+          you have
+        - telling Microsoft Windows what kind of printer you have
+
+    Setup will copy information from the Microsoft Windows
+    Setup disk, the Windows Desktop Applications disk,
+    and the Windows Utilities disk.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  : Quit                          Q      :
+                  +--------------------------------------+
+.
+
+    Setup allows you to set up Microsoft Windows and the Windows
+    Desktop Applications on the disk and in the directory you
+    specify.
+
+    Please type the full pathname of a directory for the Microsoft
+    Windows files (for example: C:\windows).
+
+    Then press the ENTER key.
+.
+
+    This procedure copies the Microsoft Windows Desktop Applications
+    onto the hard disk.
+
+                             ________________
+                            :       __       :
+                            : =====[__]===== :
+                            :________________:
+
+                      Put the Desktop Applications disk
+                              into drive A.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  : Quit                          Q      :
+                  +--------------------------------------+
+.
+
+    To print information correctly, Microsoft Windows needs to know
+    which printer (or plotter) you are using.  This procedure
+    will copy information about your printer from the Utilities
+    disk to the Windows system disk in drive B.
+
+             ________________                  ________________
+            :       __       :                :       __       :
+            : =====[__]===== :                : =====[__]===== :
+            :________________:                :________________:
+
+         Put the Utilities disk         Put the Windows system disk
+             into drive A.                      into drive B.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  : Return to Setup Menu          M      :
+                  : Quit                          Q      :
+                  +--------------------------------------+
+.
+
+    To print information correctly, Microsoft Windows needs to know
+    which printer (or plotter) you are using.  This procedure
+    will copy information about your printer from the Utilities
+    disk to your hard disk.
+
+                              ________________
+                             :       __       :
+                             : =====[__]===== :
+                             :________________:
+
+                           Put the Utilities disk
+                               into drive A.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  : Quit                          Q      :
+                  +--------------------------------------+
+.
+
+    In order to operate correctly, Microsoft Windows needs to know
+    which system module to use.
+
+    Follow these          - Find the system module you wish to use.
+    steps:                - Type the number for this system module.
+                          - Press the ENTER key. (Or press M to return
+                            to the Setup Menu.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+            System module:
+.
+
+    In order to operate correctly, Microsoft Windows needs to know
+    what kind of keyboard you have.
+
+    Follow these          - Find your keyboard on this list.
+    steps:                - Type the number for your keyboard.
+                          - Press the ENTER key. (Or press M to return
+                            to the Setup menu.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+                 Keyboard:
+.
+
+    In order to operate correctly, Microsoft Windows needs to know
+    what kind of pointing device you are using.
+
+    Follow these          - Find your pointing device on this list.
+    steps:                - Type the number for your pointing device.  (If
+                            you do not have one, type 1.)
+                          - Press the ENTER key. (Or press M to return
+                            to the Setup menu.)
+
+
+
+
+
+
+
+
+
+
+
+
+          Pointing device:
+.
+
+    In order to operate correctly, Microsoft Windows needs to know
+    what kind of graphics adapter you have.
+
+    Follow these          - Find your graphics adapter on this list.
+    steps:                - Type the number for your graphics adapter.
+                          - Press the ENTER key. (Or press M to return
+                            to the Setup Menu.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+         Graphics adapter:
+.
+
+    In order to operate correctly, Microsoft Windows needs to know
+    which sound module to use.
+
+    Follow these          - Find your sound module on this list.
+    steps:                - Type the number for your sound module.
+                          - Press the ENTER key. (Or press M to return
+                            to the Setup Menu.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+             Sound module:
+.
+
+    In order to operate correctly, Microsoft Windows needs to know
+    which communications module to use.
+
+    Follow these          - Find your communications module on this list.
+    steps:                - Type the number for your communications module.
+                          - Press the ENTER key. (Or press M to return to
+                            the Setup Menu.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Communications module:
+.
+
+
+
+
+    Follow these          - Find your printer on this list.
+    steps:                - Type the number for your printer.
+                          - Press the ENTER key. (Or press M to
+                            return to the Setup Menu.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+                  Printer:
+.
+
+    In order to operate correctly, Microsoft Windows needs to know
+    which system module to use.
+
+    Follow these          - Find the system module you wish to use.
+    steps:                - Type the number for this system module.
+                          - Press the ENTER key. (Or press Q to stop
+                            the setup of Windows.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+            System module:
+.
+
+    In order to operate correctly, Microsoft Windows needs to know
+    what kind of keyboard you have.
+
+    Follow these          - Find your keyboard on this list.
+    steps:                - Type the number for your keyboard.
+                          - Press the ENTER key. (Or press Q to stop
+                            the setup of Windows.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+                 Keyboard:
+.
+
+    In order to operate correctly, Microsoft Windows needs to know
+    what kind of pointing device you are using.
+
+    Follow these          - Find your pointing device on this list.
+    steps:                - Type the number for your pointing device.  (If
+                            you do not have one, type 1.)
+                          - Press the ENTER key. (Or press Q to stop
+                            the setup of Windows.)
+
+
+
+
+
+
+
+
+
+
+
+
+          Pointing device:
+.
+
+    In order to operate correctly, Microsoft Windows needs to know
+    what kind of graphics adapter you have.
+
+    Follow these          - Find your graphics adapter on this list.
+    steps:                - Type the number for your graphics adapter.
+                          - Press the ENTER key. (Or press Q to stop
+                            the setup of Windows.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+         Graphics adapter:
+.
+
+    In order to operate correctly, Microsoft Windows needs to know
+    which sound module to use.
+
+    Follow these          - Find your sound module on this list.
+    steps:                - Type the number for your sound module.
+                          - Press the ENTER key. (Or press Q to stop
+                            the setup of Windows.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+             Sound module:
+.
+
+    In order to operate correctly, Microsoft Windows needs to know
+    which communications module to use.
+
+    Follow these          - Find your communications module on this list.
+    steps:                - Type the number for your communications module.
+                          - Press the ENTER key. (Or press Q to stop
+                            the setup of Windows.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Communications module:
+.
+
+
+
+
+    Follow these          - Find your printer on this list.
+    steps:                - Type the number for your printer.
+                          - Press the ENTER key. (Or press Q to stop
+                            the setup of Windows.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+                  Printer:
+.
+
+    Setup is now reading files from the Applications Disk.
+.
+
+    Would you like to install from a floppy disk or from
+    the hard disk?
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Set up from a floppy disk     F      :
+                  : Set up from the hard disk     H      :
+                  +--------------------------------------+
+.
+
+.
+
+    Would you like to set up another printer/plotter?
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Set up another printer        Y      :
+                  : Continue                      N      :
+                  +--------------------------------------+
+.
+
+
+
+
+    Follow these      - Find the output port for this printer/plotter.
+    steps:            - Type the number for the printer/plotter.
+                      - Press the ENTER key. (Or press Q to stop
+                        the setup of Windows.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+              Output Port:
+.
+
+    Would you like to copy the printer/plotter file to your
+    windows system disk?
+
+        Press Y to copy the file.
+        Press N to continue.
+.
+
+    Setup now needs to read the Utilities disk.
+    Please insert it in drive A.
+
+                           ________________
+                          :       __       :
+                          : =====[__]===== :
+                          :________________:
+
+                        Put the Utilities disk
+                             into drive A.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  +--------------------------------------+
+.
+
+    Setup now needs to read the Utilities disk.
+    Please insert it in drive A.
+
+
+             ________________              ________________
+            :       __       :            :       __       :
+            : =====[__]===== :            : =====[__]===== :
+            :________________:            :________________:
+
+          Put the Utilities disk     Put the formatted system disk
+              into drive A.                  into drive B.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  +--------------------------------------+
+.
+
+    Setup now needs to read the Setup disk.
+    Please insert it in drive A.
+
+                           ________________
+                          :       __       :
+                          : =====[__]===== :
+                          :________________:
+
+                          Put the Setup disk
+                             into drive A.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  +--------------------------------------+
+.
+
+    Setup now needs to read the Setup disk.
+    Please insert it in drive A.
+
+
+             ________________              ________________
+            :       __       :            :       __       :
+            : =====[__]===== :            : =====[__]===== :
+            :________________:            :________________:
+
+            Put the Setup disk       Put the formatted system disk
+              into drive A.                  into drive B.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  +--------------------------------------+
+.
+
+    The disk in drive A is missing the necessary Utilities.  Please
+    check to make sure that the disk in drive A is the Utilities disk.
+
+                            ________________
+                           :       __       :
+                           : =====[__]===== :
+                           :________________:
+
+                         Put the Utilities disk
+                              into drive A.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  +--------------------------------------+
+.
+
+    The disk in drive A is missing the necessary Utilities.  Please
+    check to make sure that the disk in drive A is the Utilities disk.
+
+             ________________              ________________
+            :       __       :            :       __       :
+            : =====[__]===== :            : =====[__]===== :
+            :________________:            :________________:
+
+          Put the Utilities disk     Put the formatted system disk
+              into drive A.                  into drive B.
+
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  +--------------------------------------+
+.
+
+    The disk in drive A is missing the necessary files.  Please
+    check to make sure that the disk in drive A is the Setup disk.
+
+                            ________________
+                           :       __       :
+                           : =====[__]===== :
+                           :________________:
+
+                           Put the Setup disk
+                              into drive A.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  +--------------------------------------+
+.
+
+    The disk in drive A is missing the necessary files.  Please
+    check to make sure that the disk in drive A is the Setup disk.
+
+             ________________              ________________
+            :       __       :            :       __       :
+            : =====[__]===== :            : =====[__]===== :
+            :________________:            :________________:
+
+            Put the Setup disk       Put the formatted system disk
+              into drive A.                  into drive B.
+
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  +--------------------------------------+
+.
+
+    Setup is setting up Microsoft Windows on your hard disk.
+.
+
+    Setup is setting up Microsoft Windows on the disk in drive B.
+.
+
+    Your hard disk now contains an installed version of Microsoft Windows.
+
+    When you're:  +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  +--------------------------------------+
+.
+
+    The disk in drive B now contains an installed version of
+    Microsoft Windows.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Return to Setup Menu          M      :
+                  +--------------------------------------+
+.
+
+    First, some of the files from the Utilities disk must be copied
+    to your hard disk.
+
+                      ________________
+                     :       __       :
+                     : =====[__]===== :
+                     :________________:
+
+                   Put the Utilities disk
+                      into drive A.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  : Quit                          Q      :
+                  +--------------------------------------+
+.
+
+    First, some of the files from the Utilities disk must be copied
+    to your formatted system disk.
+
+             ________________                  ________________
+            :       __       :                :       __       :
+            : =====[__]===== :                : =====[__]===== :
+            :________________:                :________________:
+
+          Put the Utilities disk             Put a formatted disk
+             into drive A.                      into drive B.
+
+    When you're   +--------------------------------------+
+    ready:        : TO                          PRESS    :
+                  +--------------------------------------+
+                  : Continue                      C      :
+                  : Return to Setup Menu          M      :
+                  +--------------------------------------+
+.
